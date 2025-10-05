@@ -1,0 +1,11 @@
+{
+  "/_not-found": "/_not-found",
+  "/page": "/",
+  "/admin/page": "/admin",
+  "/insurance/page": "/insurance",
+  "/loans/page": "/loans",
+  "/marketplace/page": "/marketplace",
+  "/dashboard/page": "/dashboard",
+  "/price-prediction/page": "/price-prediction",
+  "/support/page": "/support"
+}
